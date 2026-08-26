@@ -1,4 +1,4 @@
 {
-  "kill": true,
+  "kill": false,
   "mensagem": "App em execução normal"
 }
